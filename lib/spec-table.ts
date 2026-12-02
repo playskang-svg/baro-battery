@@ -542,5 +542,33 @@ export const specModels: SpecModel[] = [
         "battery": "AGM70"
       }
     ]
+  },
+  {
+    "slug": "korando",
+    "name": "코란도",
+    "brand": "KG모빌리티",
+    "vehicleClass": "준중형 SUV",
+    "rows": [
+      {
+        "label": "코란도 C (2011.02~2013.08)",
+        "battery": "GB90R"
+      },
+      {
+        "label": "뉴 코란도 C (2013.08~2017.01)",
+        "battery": "GB90R"
+      },
+      {
+        "label": "뉴 스타일 코란도 C (2017.01~2019.02)",
+        "battery": "라벨 확인"
+      },
+      {
+        "label": "뷰티풀 코란도 스탑앤고 사양 (2019.02~)",
+        "battery": "AGM70"
+      },
+      {
+        "label": "뷰티풀 코란도 일반 사양 (2019.02~)",
+        "battery": "라벨 확인"
+      }
+    ]
   }
 ];
