@@ -2,6 +2,8 @@ import Link from '@/components/site/site-link';
 import { notFound } from 'next/navigation';
 import { guides, categories, vehicles } from '@/lib/content';
 import { Crumb, BottomCTA, GuideCard } from '@/components/site/shared';
+import { StageCta } from '@/components/site/stage-cta';
+import { isHoldRegion } from '@/lib/content';
 import { ArrowUpRight, Check, BookOpen } from 'lucide-react';
 import { contactHref } from '@/lib/site-config';
 import { pageMeta } from '@/lib/metadata';
@@ -201,7 +203,12 @@ export default async function Page({
           </div>
         </section>
       </div>
-      <BottomCTA vehicle={g.vehicle} region={g.region} position="guide_bottom" />
+      {/* 글 끝 '말' CTA (2026-12-02). 수도권 보류 지역 글은 기존 하단 배너 유지 */}
+      {isHoldRegion(g.region) ? (
+        <BottomCTA vehicle={g.vehicle} region={g.region} position="guide_bottom" />
+      ) : (
+        <StageCta stage="end" kind="guide" />
+      )}
     </main>
   );
 }
