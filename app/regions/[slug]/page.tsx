@@ -4,7 +4,10 @@ import { regions, guides, vehicles, getRegionKeywordData, operatingRegionLine, o
 import { regionFieldPhotos, regionHubSlugs } from '@/lib/field-photos';
 import { FieldPhotos } from '@/components/site/field-photos';
 import { CtaPair } from '@/components/site/cta';
-import { Crumb, PageIntro, BottomCTA, GuideCard, Steps } from '@/components/site/shared';
+import { Crumb, PageIntro, GuideCard, Steps } from '@/components/site/shared';
+import { StageCta } from '@/components/site/stage-cta';
+import { RichRegion, RegionGuideCards } from '@/components/site/rich-region';
+import { daeguGu, gumiRich } from '@/lib/daegu-gu';
 import { MapPin, Clock, ShieldAlert, HelpCircle, CheckCircle2 } from 'lucide-react';
 import { pageMeta } from '@/lib/metadata';
 
@@ -44,6 +47,23 @@ export default async function Page({ params, searchParams }: PageProps) {
   const r = regions.find((x) => x.slug === slug);
   if (!r) notFound();
 
+  // 구미는 보강 데이터(lib/daegu-gu.ts gumiRich)로 렌더. URL·title·description은 기존 그대로 (사장님 지시 2026-12-02)
+  if (slug === 'gumi' && !r.hold) {
+    const others = operatingRegions.filter((x) => x.slug !== 'gumi');
+    return (
+      <RichRegion
+        data={gumiRich}
+        displayName={r.name}
+        crumbs={[{ label: '지역별', href: '/regions' }, { label: r.name }]}
+        sidebarPosition={`region_${r.slug}`}
+        track={r.slug}
+        contactRegion={r.slug}
+        sideLinks={[
+          { title: '다른 운영 지역', links: others.map((o) => ({ label: o.name, href: `/regions/${o.slug}` })) },
+        ]}
+      />
+    );
+  }
   if (!r.hold) return <OperatingRegion r={r} />;
 
   const q = await searchParams;
@@ -197,6 +217,7 @@ function OperatingRegion({ r }: { r: (typeof regions)[number] }) {
       <div className="wrap">
         <Crumb items={[{ label: '지역별', href: '/regions' }, { label: r.name }]} />
         <PageIntro title={`${r.name} 출장 배터리 교체`} description={p.summary} />
+        <StageCta stage="top" kind="region" place={r.name} track={r.slug} />
 
         <section className="region-pseo" aria-label={`${r.name} 안내`} data-reveal>
           <div className="region-pseo-main">
@@ -210,6 +231,20 @@ function OperatingRegion({ r }: { r: (typeof regions)[number] }) {
                 </li>
               ))}
             </ul>
+
+            {r.slug === 'daegu' ? (
+              <div className="mt-6">
+                <h3 className="font-bold text-ink">구·군별 안내</h3>
+                <div className="gu-link-list">
+                  {daeguGu.map((g) => (
+                    <Link key={g.slug} href={`/regions/daegu/${g.slug}`}>
+                      <strong>대구 {g.name}</strong>
+                      <span>{g.places[0]}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ) : null}
 
             <div className="region-feature-grid mt-4">
               <div className="region-feature-box">
@@ -239,6 +274,8 @@ function OperatingRegion({ r }: { r: (typeof regions)[number] }) {
                 ))}
               </ul>
             </div>
+
+            <StageCta stage="mid" kind="region" place={r.name} track={r.slug} />
 
             <FieldPhotos photos={regionFieldPhotos[r.slug] ?? []} />
 
@@ -307,16 +344,10 @@ function OperatingRegion({ r }: { r: (typeof regions)[number] }) {
           <Steps />
         </section>
 
-        <div className="guide-grid two mt-8">
-          {guides
-            .filter((g) => g.category === 'regions' || g.slug === 'replacement-cost')
-            .map((g) => (
-              <GuideCard key={g.slug} guide={g} />
-            ))}
-        </div>
+        <RegionGuideCards />
       </div>
 
-      <BottomCTA region={r.slug} position={`region_${r.slug}`} />
+      <StageCta stage="end" kind="region" place={r.name} track={r.slug} contactRegion={r.slug} />
     </main>
   );
 }

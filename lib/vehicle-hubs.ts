@@ -13,6 +13,24 @@ export type VehicleHub = {
   imageAlt: string;
   imageCaption: string;
   image: string;
+  /** 대표 사진 크기. 없으면 1200x800 */
+  imageWidth?: number;
+  imageHeight?: number;
+  /** 규격표 위 안내문. 없으면 공통 문구 */
+  specNote?: string;
+  /** 현장 확인 사진 섹션 (선택) */
+  fieldCheck?: {
+    title: string;
+    body: string;
+    images: { src: string; width: number; height: number; alt: string; caption: string }[];
+    link?: { title: string; url: string };
+  };
+  /** 라벨 읽는 법 섹션 (선택) */
+  codeReading?: {
+    title: string;
+    items: { title: string; body: string }[];
+    link?: { title: string; url: string };
+  };
 };
 
 export const vehicleHubs: Record<string, VehicleHub> = {
@@ -2097,5 +2115,66 @@ export const vehicleHubs: Record<string, VehicleHub> = {
     "imageAlt": "티볼리 외관 참고 이미지(AI 생성)",
     "imageCaption": "AI로 생성한 참고 이미지입니다. 실제 차량과 배터리 위치는 다를 수 있습니다.",
     "image": "/images/vehicles/tivoli.webp"
+  },
+  // 코란도 (2026-12-02, 원본: _협업/assets/batterycall-daegu/korando-hub.ts, 문구 수정 금지)
+  "korando": {
+    seo: {
+      title: '코란도 출장 배터리 교체',
+      description: '코란도 C·뉴 코란도 C 배터리는 GB90R, 뷰티풀 코란도 스탑앤고는 AGM70. 세대와 스탑앤고 여부로 규격을 나누고, 현장에서 교체한 코란도 C 라벨 사진으로 확인하는 법을 안내합니다.',
+    },
+    h1: '코란도 배터리, 코란도 C는 90R · 뷰티풀 코란도 스탑앤고는 AGM70',
+    lead: '코란도는 세대가 바뀌면서 배터리도 바뀌었습니다. 코란도 C와 뉴 코란도 C(2011~2017)는 90R 규격, 뷰티풀 코란도(2019년~)의 스탑앤고 사양은 AGM70입니다. 내 차가 어느 세대인지, 신호 대기 때 시동이 저절로 꺼지는 차인지부터 확인하세요.',
+    keyFacts: [
+      '코란도 C(2011년 2월~)와 뉴 코란도 C(2013년 8월~)는 GB90R로 확인됩니다. 같은 크기를 브랜드마다 BX90R, DF90R로 부릅니다.',
+      '뷰티풀 코란도(2019년 2월~) 스탑앤고 사양은 AGM70입니다.',
+      '뉴 스타일 코란도 C(2017년 1월~2019년 2월)와 뷰티풀 코란도 일반 사양은 확인된 자료가 하나뿐이라 라벨 확인이 먼저입니다.',
+    ],
+    // 규격표 위 안내문: 기존 허브 공통 문구 대신 이 문구(specNote)를 쓰도록 선택 필드 추가
+    specNote: "제조사 공개 적용표와 판매 표기 등 2곳 이상에서 같은 규격만 표에 넣었습니다. 한 곳에서만 확인된 사양은 '라벨 확인'으로 두었습니다. 실제 차량 라벨을 우선 확인하세요.",
+    generations: [
+      { label: '코란도 C (2011.02~2013.08)', battery: 'GB90R' },
+      { label: '뉴 코란도 C (2013.08~2017.01)', battery: 'GB90R' },
+      { label: '뉴 스타일 코란도 C (2017.01~2019.02)', battery: '라벨 확인' },
+      { label: '뷰티풀 코란도 스탑앤고 사양 (2019.02~)', battery: 'AGM70' },
+      { label: '뷰티풀 코란도 일반 사양 (2019.02~)', battery: '라벨 확인' },
+    ],
+    fieldCheck: {
+      title: '현장에서 확인한 코란도 C 배터리',
+      body: '배터리콜 출장 현장에서 작업한 코란도 C의 배터리 라벨에도 GB 90R이 적혀 있었습니다. 표의 규격과 실제 차의 라벨이 같다는 뜻입니다. 작업 순서와 사진은 교체 사례에 모두 담았습니다.',
+      images: [
+        { src: '/images/field/case-korando-04-crop.webp', width: 1200, height: 900, alt: 'GB 90R 라벨이 보이는 배터리의 고정 부위를 공구로 작업하는 모습', caption: '라벨에 GB 90R이 보입니다.' },
+        { src: '/images/field/field-tester-01.webp', width: 1200, height: 846, alt: '배터리 단자에 측정기 집게를 물려 확인하는 사진', caption: '교체 후 측정기로 확인하는 모습입니다.' },
+      ],
+      link: { title: '코란도C 배터리 교체 사례 보기', url: '/guides/korando-c-battery-replacement-case' },
+    },
+    codeReading: {
+      title: "라벨의 'GB90R' 읽는 법",
+      items: [
+        { title: '90', body: '용량 급입니다. 90Ah 정도의 큰 배터리라는 뜻입니다.' },
+        { title: 'R', body: '단자 방향입니다. 같은 90이라도 L과 R은 단자 자리가 반대라 서로 바꿔 달 수 없습니다.' },
+        { title: 'GB · BX · DF', body: '브랜드마다 앞에 붙이는 이름입니다. 크기와 단자 방향이 같으면 같은 자리에 들어갑니다.' },
+      ],
+      link: { title: '배터리 라벨 규격 읽는 법 전체 보기', url: '/guides/battery-spec-code-reading' },
+    },
+    checks: [
+      { title: '세대부터 나눠 보기', body: '코란도 C 계열과 뷰티풀 코란도는 배터리 규격이 다릅니다. 앞모습이 크게 바뀐 2019년 2월 이후 차인지, 그 전 코란도 C인지부터 나눠 주세요. 등록증의 최초 등록일도 도움이 됩니다.' },
+      { title: '스탑앤고가 있으면 AGM 그대로', body: '신호 대기 때 엔진이 저절로 꺼졌다 켜지는 차는 AGM 배터리가 맞춰져 있습니다. 라벨에 AGM이 적혀 있으면 일반형으로 내리지 마세요. 수명이 빨리 줄 수 있습니다.' },
+      { title: 'R을 L로 바꾸지 않기', body: '90R 자리에 90L을 넣으면 단자가 반대쪽에 와서 케이블이 닿지 않거나 무리하게 당겨집니다. 같은 R인지 꼭 보세요.' },
+    ],
+    situations: [
+      { title: '2017~2018년식 코란도 C라면', body: '뉴 스타일 코란도 C는 확인된 자료가 하나뿐이라 이 페이지에서 규격을 정하지 않았습니다. 앞 세대와 같은 90R일 가능성이 있지만, 지금 달린 배터리 라벨을 사진으로 보내 주시면 그대로 맞춥니다.' },
+      { title: '뷰티풀 코란도인데 스탑앤고가 없다면', body: '일반 사양은 자료가 갈려 규격을 정하지 않았습니다. 라벨의 코드와 단자 방향을 먼저 확인합니다.' },
+      { title: '코란도 스포츠·투리스모를 탄다면', body: '이름은 비슷하지만 다른 차입니다. 다만 코란도 스포츠(2012~)와 코란도 투리스모(2013~)도 90R(GB90R) 규격으로 확인됩니다.' },
+    ],
+    faq: [
+      { q: '코란도 C와 뷰티풀 코란도는 배터리가 같나요?', a: '다릅니다. 코란도 C와 뉴 코란도 C는 GB90R, 뷰티풀 코란도 스탑앤고 사양은 AGM70입니다. 세대가 다르면 크기와 종류가 달라 같은 배터리로 보지 않습니다.' },
+      { q: 'GB90R과 DF90R, BX90R은 다른 배터리인가요?', a: '브랜드가 붙인 이름만 다르고 크기와 단자 방향은 같은 90R 규격입니다. 어느 브랜드든 제조일자가 오래되지 않은 제품이 좋습니다.' },
+      { q: '코란도 C 밧데리 수명은 얼마나 가나요?', a: '타는 거리와 습관에 따라 달라서 몇 년이라고 정해 말하기 어렵습니다. 아침 시동이 힘없이 걸리기 시작하면 측정해 보는 것이 가장 정확합니다.' },
+    ],
+    image: '/images/field/case-korando-01.webp',
+    imageWidth: 1200,
+    imageHeight: 900,
+    imageAlt: '흰색 쌍용 코란도C 뒷모습, 번호판은 가림 처리',
+    imageCaption: '배터리콜 출장 현장에서 찍은 코란도 C입니다. 번호판은 가렸습니다.',
   }
 };

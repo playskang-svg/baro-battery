@@ -19,7 +19,9 @@ export function CtaPair({ position, className = '' }: { position: string; classN
   const slug = useRegionSlug();
   const c = regionContact(slug ?? undefined);
   if (!c.tel) return null;
-  const track = slug && !position.endsWith(`_${slug}`) ? `${position}_${slug}` : position;
+  // 이미 지역 slug가 들어 있으면(region_daegu, region_daegu_suseong-gu, region_cta_top_daegu_jung-gu 등) 다시 붙이지 않는다
+  const hasSlug = slug && (position.endsWith(`_${slug}`) || position.includes(`_${slug}_`));
+  const track = slug && !hasSlug ? `${position}_${slug}` : position;
   return (
     <div className={`cta-pair ${className}`.trim()}>
       <a href={c.tel} data-track={track} data-channel="phone">
