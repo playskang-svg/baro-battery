@@ -1,6 +1,6 @@
 import Link from '@/components/site/site-link';
 import { notFound } from 'next/navigation';
-import { guides, categories, vehicles } from '@/lib/content';
+import { guides, categories, isLiveLink } from '@/lib/content';
 import { Crumb, BottomCTA, GuideCard } from '@/components/site/shared';
 import { StageCta } from '@/components/site/stage-cta';
 import { isHoldRegion } from '@/lib/content';
@@ -128,7 +128,7 @@ export default async function Page({
             {g.relatedLinks?.length ? (
               <section className="article-checklist">
                 <h2>함께 확인할 배터리 가이드</h2>
-                {g.relatedLinks.filter((item) => !item.url.startsWith('/vehicles/') || vehicles.some((v) => `/vehicles/${v.slug}` === item.url)).map((item) => (
+                {g.relatedLinks.filter((item) => isLiveLink(item.url)).map((item) => (
                   <p key={item.url}>
                     <Check size={18} />
                     <Link href={item.url}>{item.title}</Link>

@@ -34,6 +34,14 @@ const localBindingConfig = {
     : [],
 };
 
+const publishDate = () => {
+  const date =
+    process.env.PUBLISH_DATE ||
+    new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error(`PUBLISH_DATE 형식 오류: ${date}`);
+  return date;
+};
+
 export default defineConfig(async () => {
   // Keep Wrangler and Miniflare state project-local. These are non-secret tool
   // settings; application environment belongs in ignored `.env*` files.
@@ -45,6 +53,8 @@ export default defineConfig(async () => {
   const { cloudflare } = await import('@cloudflare/vite-plugin');
 
   return {
+    // 예약 공개 기준일(KST). 점검할 때는 PUBLISH_DATE=2026-12-17 npm run build 처럼 바꿔 본다.
+    define: { __PUBLISH_DATE__: JSON.stringify(publishDate()) },
     css: { postcss: { plugins: [tailwindcss()] } },
     server: isCodexSeatbeltSandbox
       ? { watch: { useFsEvents: false, usePolling: true } }

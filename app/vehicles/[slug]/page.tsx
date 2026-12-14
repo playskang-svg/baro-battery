@@ -1,6 +1,6 @@
 import Link from '@/components/site/site-link';
 import { notFound } from 'next/navigation';
-import { vehicles, guides, operatingRegions } from '@/lib/content';
+import { vehicles, guides, isLiveLink, operatingRegions } from '@/lib/content';
 import { vehicleHubs } from '@/lib/vehicle-hubs';
 import { Crumb, PageIntro, BottomCTA, GuideCard, Trust, Steps } from '@/components/site/shared';
 import { StageCta } from '@/components/site/stage-cta';
@@ -88,7 +88,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                 <div className="vehicle-hub-photos">
                   <FieldPhotos photos={hub.fieldCheck.images} />
                 </div>
-                {hub.fieldCheck.link ? (
+                {hub.fieldCheck.link && isLiveLink(hub.fieldCheck.link.url) ? (
                   <div className="inline-note">
                     <Link href={hub.fieldCheck.link.url}>{hub.fieldCheck.link.title} ↗</Link>
                   </div>
@@ -106,7 +106,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                     </div>
                   ))}
                 </div>
-                {hub.codeReading.link ? (
+                {hub.codeReading.link && isLiveLink(hub.codeReading.link.url) ? (
                   <div className="inline-note">
                     <Link href={hub.codeReading.link.url}>{hub.codeReading.link.title} ↗</Link>
                   </div>

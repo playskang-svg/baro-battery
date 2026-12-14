@@ -1,3 +1,6 @@
+import { isReleased } from './publish-gate';
+import { scheduledGuides } from './scheduled/guides';
+import { scheduledVehicles } from './scheduled/vehicles';
 import { isRegionPublished } from './region-registry';
 
 export const categories = [
@@ -404,8 +407,8 @@ export const allVehicles: Vehicle[] = [
 ];
 
 /** 공개(published) 차종만. 사이트 전체가 이 목록만 쓴다. */
-export const vehicles: Vehicle[] = allVehicles.filter(
-  (v) => v.status === 'published',
+export const vehicles: Vehicle[] = [...allVehicles, ...scheduledVehicles].filter(
+  (v) => v.status === 'published' && isReleased(v),
 );
 export type Region = {
   slug: string;
@@ -729,7 +732,7 @@ const gimg = (src: string, w: number, h: number, alt: string, caption: string) =
   imageAlt: alt,
   imageCaption: caption,
 });
-export const guides: Guide[] = [
+const allGuides: Guide[] = [
   {
     slug: 'grandeur-battery-check',
     category: 'vehicles',
@@ -2509,6 +2512,16 @@ export const guides: Guide[] = [
     ]
   },
 ];
+
+/** 공개일이 지난 가이드만. PURE 표시는 브라우저 번들에 글 본문이 실리지 않게 한다. */
+export const guides: Guide[] = /* @__PURE__ */ [...allGuides, ...scheduledGuides].filter(isReleased);
+
+/** 아직 공개 전이거나 없는 차종·가이드로 가는 링크를 걸러낸다. */
+export const isLiveLink = (url: string) => {
+  const m = url.match(/^\/(vehicles|guides)\/([^/?#]+)/);
+  if (!m) return true;
+  return (m[1] === 'vehicles' ? vehicles : guides).some((x) => x.slug === m[2]);
+};
 export const faqs = [
   {
     q: '문자 문의할 때 무엇이 필요한가요?',
