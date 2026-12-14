@@ -194,8 +194,24 @@ export const specModels: SpecModel[] = [
     "vehicleClass": "준중형",
     "rows": [
       {
-        "label": "MD",
-        "battery": "GB57220 / GB55457 / GB54459"
+        "label": "아반떼 MD 가솔린·LPG (2010~2013)",
+        "battery": "GB56219"
+      },
+      {
+        "label": "더 뉴 아반떼 MD 가솔린·LPG (2013~2015)",
+        "battery": "GB56219"
+      },
+      {
+        "label": "아반떼 MD 블루세이버 가솔린 (2011~2012)",
+        "battery": "AGM70"
+      },
+      {
+        "label": "아반떼 MD·더 뉴 MD 디젤 (2010~2015)",
+        "battery": "AGM70"
+      },
+      {
+        "label": "아반떼 MD 쿠페 (2013~2015)",
+        "battery": "라벨 확인"
       }
     ]
   },
