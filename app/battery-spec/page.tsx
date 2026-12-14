@@ -30,7 +30,7 @@ export default function Page() {
           크기 이름으로 대응됩니다(예: GB80L=BX80L=DF80L).
         </div>
         {BRANDS.map((brand) => {
-          const models = specModels.filter((m) => m.brand === brand);
+          const models = specModels.filter((m) => m.brand === brand && published.has(m.slug));
           if (!models.length) return null;
           return (
             <section className="section spec-table-section" key={brand}>

@@ -1,5 +1,6 @@
 // 차종 허브 본문. 원본: _협업/assets/batterycall-vehicles/hubs_final/*.json (notes 제외). 문구 임의 수정 금지.
 import type { VehicleGeneration } from './content';
+import { scheduledHubs } from './scheduled/hubs';
 
 export type VehicleHub = {
   seo: { title: string; description: string };
@@ -34,6 +35,7 @@ export type VehicleHub = {
 };
 
 export const vehicleHubs: Record<string, VehicleHub> = {
+  ...scheduledHubs,
   "avante": {
     "seo": {
       "title": "아반떼 출장 배터리 교체",

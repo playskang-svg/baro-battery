@@ -1,8 +1,11 @@
 // 규격 조견표 데이터. 원본: _협업/assets/batterycall-vehicles/spec-table.json (현장 기준, 로케트 GB 코드)
 // hold_not_published 항목은 이 파일에 넣지 않는다.
+import { scheduledHubs } from './scheduled/hubs';
+import { scheduledVehicles } from './scheduled/vehicles';
+
 export type SpecRow = { label: string; battery: string };
 export type SpecModel = { slug: string; name: string; brand: string; vehicleClass: string; rows: SpecRow[] };
-export const specModels: SpecModel[] = [
+const baseSpecModels: SpecModel[] = [
   {
     "slug": "grandeur",
     "name": "그랜저",
@@ -587,4 +590,16 @@ export const specModels: SpecModel[] = [
       }
     ]
   }
+];
+
+/** 예약 공개 차종의 행은 허브 규격표를 그대로 쓴다. 공개 여부는 조견표 페이지에서 거른다. */
+export const specModels: SpecModel[] = [
+  ...baseSpecModels,
+  ...scheduledVehicles.map((v) => ({
+    slug: v.slug,
+    name: v.name,
+    brand: v.brand,
+    vehicleClass: v.vehicleClass,
+    rows: scheduledHubs[v.slug].generations.map(({ label, battery }) => ({ label, battery })),
+  })),
 ];

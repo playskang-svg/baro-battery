@@ -5,6 +5,13 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # 예약 공개: 매일 06:07 KST에 다시 빌드·배포해 그날 공개분을 연다 (lib/publish-gate.ts)
+  schedule:
+    - cron: '7 21 * * *'
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -30,3 +37,9 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # 그날 공개된 URL을 검색엔진에 알린다. 실패해도 배포에는 영향 없음
+      - name: Submit today's URLs to IndexNow
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: node scripts/indexnow-today.mjs
