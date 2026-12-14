@@ -207,9 +207,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "두 제조사 표에서 3.0과 3.3 모두 GB80L 계열로 적혀 있습니다. 다만 표 한 곳은 3.3에 더 큰 용량을 적고 있어, 3.3은 헌 배터리 라벨을 사진으로 한 번 맞춰 봅니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -277,9 +277,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "네, 2017년 이후 더 뉴 아베오도 GB56219로 확인됩니다. 다만 라벨의 코드를 함께 확인하고 교체합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -347,11 +347,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "가솔린은 확인된 자료가 한곳뿐이라 규격을 정하지 않았습니다. 라벨 코드와 단자 방향을 확인한 뒤 맞는 배터리로 교체합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-tester-01.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
-    "imageHeight": 846
+    "imageHeight": 900
   },
   "carens": {
     "seo": {
@@ -429,11 +429,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "2021년 12월에 나온 4세대 카렌스는 국내에서 판매되지 않았습니다. 이 페이지는 국내 판매된 2006~2018년 모델만 다루니 표의 규격을 해외형에 대입하지 마세요."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-01.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
-    "imageHeight": 800
+    "imageHeight": 900
   },
   "chairman": {
     "seo": {
@@ -511,9 +511,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "가능합니다. 큰 배터리라 무게가 있어 차 위치와 주차 환경을 알려 주시면 도움이 됩니다. 현장에서 상태를 측정한 뒤 규격에 맞는 새 배터리로 교체합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -725,9 +725,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "권하지 않습니다. 제조사 적용표에 AGM105로 올라 있는 차라 같은 AGM으로 맞추는 것이 기본입니다. 종류를 낮추면 충전 방식이 맞지 않아 기대만큼 오래 쓰지 못할 수 있습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -791,9 +791,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "아닙니다. AGM80은 길이가 더 길어 자리에 맞지 않을 수 있습니다. 이쿼녹스는 AGM70이니 임의로 바꾸지 않습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -949,11 +949,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "디젤은 80 용량대 GB80L로 확인됩니다. 제조사 표 세 곳이 모두 80 용량대를 적었고, 브랜드별로 BX80L, DF80L이라고도 부릅니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-01.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
-    "imageHeight": 800
+    "imageHeight": 900
   },
   "g70": {
     "seo": {
@@ -1023,9 +1023,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "출처 사이에 용량이 다르게 적힌 경우가 있어 확정하지 못했습니다. 틀린 용량을 안내하는 것보다 라벨을 직접 확인하는 편이 안전해서 라벨 확인으로 두었습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1247,9 +1247,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "3.0 디젤도 AGM95R로 확인됩니다. 판매 표기와 교체 사례가 가솔린 2.5, 3.5와 디젤 3.0을 엔진 구분 없이 같은 규격으로 적어, 엔진 때문에 따로 나눌 필요가 없습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1325,9 +1325,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "스탑앤고가 달린 PD는 AGM70입니다. 스탑앤고가 없는 PD 가솔린은 62Ah급과 72Ah급으로 나뉘어 표에 넣지 않았고, 라벨을 확인한 뒤 안내합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1399,11 +1399,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "2015년 이전에는 둘 다 GB80L이라 같고, 이후에는 디젤만 AGM70으로 바뀌기 때문입니다. 그래서 연료와 연식 두 가지를 함께 알려 주셔야 정확합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-tester-01.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
-    "imageHeight": 846
+    "imageHeight": 900
   },
   "k8": {
     "seo": {
@@ -1479,11 +1479,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "12V 보조배터리 규격이 한 곳에서만 확인되어 확정하지 않았습니다. 달린 라벨의 코드와 단자 방향을 알려 주시면 그대로 맞춥니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-01.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
-    "imageHeight": 800
+    "imageHeight": 900
   },
   "kona": {
     "seo": {
@@ -1549,9 +1549,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "아닙니다. 전기차와 하이브리드는 12V 보조배터리의 종류가 달라 이 표와 별개입니다. 해당 차라면 라벨과 사양을 먼저 확인한 뒤 맞는 제품을 안내합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1771,9 +1771,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "표기상 2.0 터보는 GB57820 일반형으로 확인됩니다. 같은 말리부라도 엔진에 따라 맞춘 종류가 다릅니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1845,9 +1845,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "바꿔 달 수 없습니다. 단자의 플러스·마이너스 자리가 반대라 케이블이 닿지 않습니다. 기존 라벨과 같은 글자인지 꼭 확인해서 맞춥니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -1923,11 +1923,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "권하지 않습니다. 출고 때 AGM이 달린 차는 충방전 요구가 높아 일반형을 넣으면 수명이 짧아질 수 있습니다. AGM 종류를 유지해 교체합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-tester-01.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
-    "imageHeight": 846
+    "imageHeight": 900
   },
   "opirus": {
     "seo": {
@@ -1997,9 +1997,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "아만티는 같은 차의 북미 수출 이름이라 국내 정비 대상이 아닙니다. 이 페이지는 국내에서 판매된 오피러스, 뉴 오피러스, 오피러스 프리미엄만 다룹니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2225,9 +2225,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "다릅니다. QM3 디젤은 AGM70이고, QM6는 가솔린·디젤·LPG에 따라 갈립니다. 같은 르노코리아 차라도 모델별로 각각 확인해서 안내합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2299,9 +2299,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "판매 자료 기준으로 연료별 규격은 같은 계열입니다. 다만 24년형처럼 일부 연식은 구분 자료가 부족해, 마지막에는 차량 라벨을 확인하고 맞춥니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2371,7 +2371,7 @@ export const scheduledHubs: Record<string, VehicleHub> = {
       },
       {
         "q": "올뉴 렉스턴 규격을 그대로 써도 되나요?",
-        "a": "그렇게 알려 드리지 않습니다. 올뉴 렉스턴은 별도 허브에서 안내하는 AGM 규격이고, 렉스턴 스포츠는 기본이 90R입니다. 차종별 라벨을 따로 확인합니다."
+        "a": "그렇게 알려 드리지 않습니다. 올뉴 렉스턴은 별도 페이지에서 안내하는 AGM 규격이고, 렉스턴 스포츠는 기본이 90R입니다. 차종별 라벨을 따로 확인합니다."
       }
     ],
     "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
@@ -2548,9 +2548,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "AGM60DL처럼 끝에 붙은 글자가 크기와 단자 방향을 나타냅니다. 셀토스는 L 방향으로 확인되니 R 방향 제품은 서로 바꿔 달 수 없습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2778,9 +2778,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "플러스 단자가 놓인 방향을 나타내는 글자입니다. L과 반대 방향이라 같은 용량이어도 서로 바꿔 쓸 수 없습니다. 장착 전 마지막에 단자 위치를 헌 배터리와 맞춰 봅니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2860,9 +2860,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "확인된 2.0 터보, 3.3 터보, 2.2 디젤이 모두 AGM입니다. 일반형으로 바꾸면 출고 사양과 달라지니, 달린 라벨의 AGM 표기와 용량을 그대로 맞추는 것이 좋습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -2930,11 +2930,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "권하지 않습니다. 가솔린과 디젤 모두 출고 때 AGM이 맞춰져 있습니다. 같은 크기를 찾더라도 AGM 제품으로 맞추는 것이 출고 사양을 지키는 방법입니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-tester-01.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
-    "imageHeight": 846
+    "imageHeight": 900
   },
   "torres": {
     "seo": {
@@ -2997,11 +2997,11 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "확정해 드리기 어렵습니다. 하이브리드의 12V 배터리는 코드가 공개된 자료를 찾지 못해, 현재 장착된 라벨을 읽고 같은 종류로 안내하는 방식으로 진행합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-01.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
-    "imageHeight": 800
+    "imageHeight": 900
   },
   "trailblazer": {
     "seo": {
@@ -3063,9 +3063,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "70Ah급 AGM 종류이고 단자 방향은 L 타입입니다. 길이가 277mm 안팎이라 같은 70이라도 다른 크기의 배터리는 자리에 맞지 않을 수 있습니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "장갑을 낀 두 손이 엔진룸 배터리 부근에서 작업하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-label-02.webp",
+    "image": "/images/field/field-work-09.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -3289,9 +3289,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "두 자료의 값이 충돌해서 어느 쪽도 독립적으로 뒷받침되지 않았습니다. 아는 척 적는 것보다 모른다고 밝히고 라벨로 확인하는 방식이 고객에게 더 정직합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 양극 단자와 체결 부위를 가까이서 찍은 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-03.webp",
+    "image": "/images/field/field-terminal-01.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   },
@@ -3356,9 +3356,9 @@ export const scheduledHubs: Record<string, VehicleHub> = {
         "a": "확정할 수 없습니다. 하이브리드의 12V 배터리는 규격 자료를 찾지 못했습니다. 모델을 알려 주시면 라벨을 확인한 뒤 방문 가능 여부와 규격을 안내합니다."
       }
     ],
-    "imageAlt": "배터리 단자 쪽을 작업하는 출장 현장 사진",
+    "imageAlt": "배터리 단자에 테스터 집게를 물리고 전압을 확인하는 모습",
     "imageCaption": "배터리콜 출장 현장 사진입니다. 이 차종을 찍은 사진은 아닙니다.",
-    "image": "/images/field/field-work-04.webp",
+    "image": "/images/field/field-tester-03.webp",
     "imageWidth": 1200,
     "imageHeight": 900
   }
