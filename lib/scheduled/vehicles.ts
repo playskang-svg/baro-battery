@@ -240,7 +240,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "compact",
     "status": "published",
-    "publishedAt": "2026-12-31"
+    "publishedAt": "2027-01-06"
   },
   {
     "slug": "equinox",
@@ -250,7 +250,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "suv",
     "status": "published",
-    "publishedAt": "2027-01-01"
+    "publishedAt": "2027-01-11"
   },
   {
     "slug": "equus",
@@ -260,7 +260,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-01"
+    "publishedAt": "2027-01-12"
   },
   {
     "slug": "damas",
@@ -270,7 +270,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "minivan",
     "status": "published",
-    "publishedAt": "2027-01-02"
+    "publishedAt": "2027-01-15"
   },
   {
     "slug": "matiz",
@@ -280,7 +280,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "compact",
     "status": "published",
-    "publishedAt": "2027-01-02"
+    "publishedAt": "2027-01-18"
   },
   {
     "slug": "korando-turismo",
@@ -290,7 +290,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "minivan",
     "status": "published",
-    "publishedAt": "2027-01-03"
+    "publishedAt": "2027-01-21"
   },
   {
     "slug": "labo",
@@ -300,7 +300,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "truck",
     "status": "published",
-    "publishedAt": "2027-01-03"
+    "publishedAt": "2027-01-22"
   },
   {
     "slug": "opirus",
@@ -310,7 +310,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-04"
+    "publishedAt": "2027-01-28"
   },
   {
     "slug": "rexton",
@@ -320,7 +320,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "suv",
     "status": "published",
-    "publishedAt": "2027-01-05"
+    "publishedAt": "2027-02-03"
   },
   {
     "slug": "forte",
@@ -330,7 +330,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-06"
+    "publishedAt": "2027-02-10"
   },
   {
     "slug": "veloster",
@@ -340,7 +340,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "compact",
     "status": "published",
-    "publishedAt": "2027-01-06"
+    "publishedAt": "2027-02-11"
   },
   {
     "slug": "aveo",
@@ -350,7 +350,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "compact",
     "status": "published",
-    "publishedAt": "2027-01-07"
+    "publishedAt": "2027-02-16"
   },
   {
     "slug": "soul",
@@ -360,7 +360,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "suv",
     "status": "published",
-    "publishedAt": "2027-01-07"
+    "publishedAt": "2027-02-17"
   },
   {
     "slug": "chairman",
@@ -370,7 +370,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-08"
+    "publishedAt": "2027-02-22"
   },
   {
     "slug": "cruze",
@@ -380,7 +380,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-08"
+    "publishedAt": "2027-02-23"
   },
   {
     "slug": "actyon",
@@ -390,7 +390,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "suv",
     "status": "published",
-    "publishedAt": "2027-01-09"
+    "publishedAt": "2027-02-26"
   },
   {
     "slug": "pride",
@@ -400,7 +400,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "compact",
     "status": "published",
-    "publishedAt": "2027-01-09"
+    "publishedAt": "2027-03-02"
   },
   {
     "slug": "accent",
@@ -410,7 +410,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-10"
+    "publishedAt": "2027-03-04"
   },
   {
     "slug": "carens",
@@ -420,7 +420,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "minivan",
     "status": "published",
-    "publishedAt": "2027-01-10"
+    "publishedAt": "2027-03-05"
   },
   {
     "slug": "maxcruz",
@@ -430,7 +430,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "suv",
     "status": "published",
-    "publishedAt": "2027-01-10"
+    "publishedAt": "2027-03-08"
   },
   {
     "slug": "aslan",
@@ -440,7 +440,7 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-11"
+    "publishedAt": "2027-03-09"
   },
   {
     "slug": "i40",
@@ -450,6 +450,6 @@ export const scheduledVehicles: Vehicle[] = [
     "note": "세대 · 장착 배터리 규격 확인",
     "body": "sedan",
     "status": "published",
-    "publishedAt": "2027-01-11"
+    "publishedAt": "2027-03-10"
   }
 ];
