@@ -2940,8 +2940,8 @@ export const scheduledGuides: Guide[] = [
     "title": "자동차 배터리 무게와 크기: 같은 용량이라도 달라지는 이유",
     "excerpt": "자동차 배터리는 무겁고 크기 규격이 여러 가지입니다. 무게가 달라지는 이유, 크기와 단자 방향을 확인하는 법, 옮길 때 주의할 점을 숫자 없이 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2026-12-31",
-    "updatedAt": "2026-12-31",
+    "publishedAt": "2027-01-04",
+    "updatedAt": "2027-01-04",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3013,8 +3013,8 @@ export const scheduledGuides: Guide[] = [
     "title": "CCA란? 배터리 라벨의 저온 시동 숫자 읽기",
     "excerpt": "배터리 라벨에 적힌 CCA가 무엇을 재는 숫자인지, 숫자가 클수록 어떤 점이 좋은지, 그래도 이것만 보고 고르면 안 되는 이유를 알기 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2026-12-31",
-    "updatedAt": "2026-12-31",
+    "publishedAt": "2027-01-05",
+    "updatedAt": "2027-01-05",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3106,8 +3106,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB50L 배터리 규격: 50Ah급 L형, 레이에서 보는 코드",
     "excerpt": "GB50L은 50Ah급 L형 배터리입니다. 제원과 크기, 길이가 같은 GB54459와 60Ah급 코드와의 차이, 레이 안내 기준 적용 사례를 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-01",
-    "updatedAt": "2027-01-01",
+    "publishedAt": "2027-01-07",
+    "updatedAt": "2027-01-07",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3187,8 +3187,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB80R 배터리 규격: 80Ah급 R형, GB80L과 헷갈리지 않는 법",
     "excerpt": "GB80R은 80Ah급 R형 배터리로, 크기는 GB80L과 같고 단자 방향만 반대입니다. 제원표의 단자 표시 읽는 법과 포터·스타렉스 LPG 사례를 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-01",
-    "updatedAt": "2027-01-01",
+    "publishedAt": "2027-01-08",
+    "updatedAt": "2027-01-08",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3272,8 +3272,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB57220 배터리, 72Ah급 DIN 규격 읽기와 확인할 점",
     "excerpt": "GB57220은 72Ah급 DIN 규격입니다. 출고 때 이 용량이 달린 아반떼 MD 사례와 GB57219, GB56219 같은 이웃 코드와의 차이를 쉽게 풀었습니다.",
     "status": "published",
-    "publishedAt": "2027-01-02",
-    "updatedAt": "2027-01-02",
+    "publishedAt": "2027-01-13",
+    "updatedAt": "2027-01-13",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3349,8 +3349,8 @@ export const scheduledGuides: Guide[] = [
     "title": "전기차 12V 보조배터리: 큰 배터리가 있어도 방전되는 이유",
     "excerpt": "전기차에도 12V 보조배터리가 따로 있습니다. 하는 일과 방전될 수 있는 이유, 현대 설명서의 12V 보조 배터리 세이버+ 기능이 막지 못하는 경우를 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-02",
-    "updatedAt": "2027-01-02",
+    "publishedAt": "2027-01-14",
+    "updatedAt": "2027-01-14",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3422,8 +3422,8 @@ export const scheduledGuides: Guide[] = [
     "title": "하이브리드 차에도 12V 배터리가 있습니다: 역할과 방전 때 확인할 것",
     "excerpt": "하이브리드 차는 고전압 배터리 말고도 12V 보조배터리를 씁니다. 두 배터리의 역할 차이와 방전됐을 때 제조사 설명서에서 안내하는 순서를 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-03",
-    "updatedAt": "2027-01-03",
+    "publishedAt": "2027-01-19",
+    "updatedAt": "2027-01-19",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3495,8 +3495,8 @@ export const scheduledGuides: Guide[] = [
     "title": "보험 긴급출동 배터리 충전과 교체의 차이",
     "excerpt": "보험 긴급출동은 방전된 배터리를 충전해 시동을 걸어 주는 서비스가 많고, 배터리를 새로 바꾸는 것은 다른 일입니다. 둘의 차이와 확인할 점을 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-03",
-    "updatedAt": "2027-01-03",
+    "publishedAt": "2027-01-20",
+    "updatedAt": "2027-01-20",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3568,8 +3568,8 @@ export const scheduledGuides: Guide[] = [
     "title": "BX80L 배터리 읽는 법: BX 표기와 BX80DL, GB80L의 관계",
     "excerpt": "BX80L은 BX 머리글자를 쓰는 일반형 80Ah급 L형 표기입니다. D가 붙은 BX80DL과의 차이, 같은 차 이름에서 세대에 따라 표기가 바뀌는 예를 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-04",
-    "updatedAt": "2027-01-04",
+    "publishedAt": "2027-01-25",
+    "updatedAt": "2027-01-25",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3645,8 +3645,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB58014 배터리, 80Ah급 규격과 LPG 사양 이야기",
     "excerpt": "GB58014는 80Ah급 DIN 규격입니다. K7과 SM5 LPG 사양에서 나오는 사례와 GB57820과의 차이, 확인 요령을 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-04",
-    "updatedAt": "2027-01-04",
+    "publishedAt": "2027-01-26",
+    "updatedAt": "2027-01-26",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3726,8 +3726,8 @@ export const scheduledGuides: Guide[] = [
     "title": "오토스탑(ISG) 차 배터리: 일반 배터리로 바꾸면 안 되는 이유",
     "excerpt": "오토스탑(ISG)이 달린 차는 지정 배터리와 배터리 센서가 중요합니다. 제조사 설명서의 교체 주의사항과 센서 활성화 방법, 기능을 끄면 배터리에 도움이 되는지 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-04",
-    "updatedAt": "2027-01-04",
+    "publishedAt": "2027-01-27",
+    "updatedAt": "2027-01-27",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3799,8 +3799,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB60L 배터리 규격: 60Ah급 L형이라는 뜻과 GB60AL과의 관계",
     "excerpt": "GB60L로 검색하면 나오는 60Ah급 L형 표기를 정리했습니다. 제조사 크기표에 있는 GB60AL, GB60R과의 차이와 라벨로 확인하는 방법을 담았습니다.",
     "status": "published",
-    "publishedAt": "2027-01-05",
-    "updatedAt": "2027-01-05",
+    "publishedAt": "2027-01-29",
+    "updatedAt": "2027-01-29",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -3876,8 +3876,8 @@ export const scheduledGuides: Guide[] = [
     "title": "차를 오래 세워 두면 방전되는 이유와 예방법",
     "excerpt": "장기간 운행하지 않을 때 배터리가 방전되는 이유와 제조사 안내의 예방 요령, 단자 분리나 시동 걸기의 한계, 돌아와서 시동이 안 걸릴 때 할 일을 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-05",
-    "updatedAt": "2027-01-05",
+    "publishedAt": "2027-02-01",
+    "updatedAt": "2027-02-01",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -3969,8 +3969,8 @@ export const scheduledGuides: Guide[] = [
     "title": "MF 배터리란? 보충이 필요 없는 무보수 배터리",
     "excerpt": "MF 배터리가 무엇인지, 일반 배터리와 무엇이 다른지, AGM·EFB와 어떻게 구분하는지, 관리할 때 알아 둘 점을 제조사 안내를 바탕으로 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-05",
-    "updatedAt": "2027-01-05",
+    "publishedAt": "2027-02-02",
+    "updatedAt": "2027-02-02",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4058,8 +4058,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB120L 배터리 규격: 120Ah급 화물차·버스용 L형 배터리",
     "excerpt": "GB120L은 120Ah급 L형 대형 배터리입니다. 제원과 크기, 승용 코드 GB100L과의 차이, 쓰이는 차의 종류와 무거운 배터리를 다룰 때 볼 점을 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-06",
-    "updatedAt": "2027-01-06",
+    "publishedAt": "2027-02-04",
+    "updatedAt": "2027-02-04",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -4135,8 +4135,8 @@ export const scheduledGuides: Guide[] = [
     "title": "GB55457 배터리, 54Ah급 규격 읽기와 비슷한 번호 구분",
     "excerpt": "GB55457은 54Ah급 DIN 규격입니다. 출고 때 이 용량이 달린 아반떼 MD 가솔린 사례와 GB54459, GB56219와의 차이를 쉽게 설명합니다.",
     "status": "published",
-    "publishedAt": "2027-01-06",
-    "updatedAt": "2027-01-06",
+    "publishedAt": "2027-02-05",
+    "updatedAt": "2027-02-05",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -4212,8 +4212,8 @@ export const scheduledGuides: Guide[] = [
     "title": "57412(DIN74L) 배터리, 74Ah급 번호와 L 표기 읽기",
     "excerpt": "57412는 DIN74L로도 불리는 74Ah급 DIN 번호입니다. 번호 읽는 법과 L 표기의 뜻, 라벨에 이름이 두 가지로 보일 때 확인할 점을 설명합니다.",
     "status": "published",
-    "publishedAt": "2027-01-07",
-    "updatedAt": "2027-01-07",
+    "publishedAt": "2027-02-12",
+    "updatedAt": "2027-02-12",
     "author": "배터리콜",
     "postCategories": [
       "vehicles"
@@ -4285,8 +4285,8 @@ export const scheduledGuides: Guide[] = [
     "title": "암전류란? 시동을 끈 뒤에도 새는 전기",
     "excerpt": "시동을 끈 뒤에도 새는 전기, 암전류의 뜻과 학술 자료의 기준값 설명, 차량마다 다르다는 점, 방전이 반복될 때 의심할 후장착 장치와 점검 요청 방법을 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-07",
-    "updatedAt": "2027-01-07",
+    "publishedAt": "2027-02-15",
+    "updatedAt": "2027-02-15",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4378,8 +4378,8 @@ export const scheduledGuides: Guide[] = [
     "title": "직접 교체와 출장 교체 비교: 무엇이 다르고 무엇을 확인할까",
     "excerpt": "배터리를 직접 갈지 출장 교체를 맡길지 고민될 때 비교할 항목을 정리했습니다. 준비물과 위험, 헌 배터리 처리, 차종별 주의점을 알고 선택하면 도움이 됩니다.",
     "status": "published",
-    "publishedAt": "2027-01-08",
-    "updatedAt": "2027-01-08",
+    "publishedAt": "2027-02-18",
+    "updatedAt": "2027-02-18",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4451,8 +4451,8 @@ export const scheduledGuides: Guide[] = [
     "title": "여름철 자동차 배터리, 더위가 약하게 만드는 이유",
     "excerpt": "여름 고온에서 배터리 성능이 떨어지는 이유와 장마철 단자 부식, 제조사 안내의 여름철 관리 요령, 폭염 전에 점검하면 좋은 신호를 알기 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-08",
-    "updatedAt": "2027-01-08",
+    "publishedAt": "2027-02-19",
+    "updatedAt": "2027-02-19",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4548,8 +4548,8 @@ export const scheduledGuides: Guide[] = [
     "title": "지하주차장에서 출장 배터리 교체를 받으려면 준비할 것",
     "excerpt": "지하주차장에 세워 둔 차도 출장 교체가 가능한지 궁금하시죠. 문의 전에 준비할 위치 정보, 출입과 주차 조건, 작업 공간과 안전, 사진 자료를 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-09",
-    "updatedAt": "2027-01-09",
+    "publishedAt": "2027-02-24",
+    "updatedAt": "2027-02-24",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4621,8 +4621,8 @@ export const scheduledGuides: Guide[] = [
     "title": "중고차 살 때 배터리 확인: 무엇을 보고 무엇은 확인하기 어려울까",
     "excerpt": "중고차를 사기 전 배터리는 어떻게 확인할 수 있을까요? 라벨의 제조일 확인, 시동 상태 보기, 점검 요청 방법과 눈으로 알기 어려운 한계를 쉽게 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-09",
-    "updatedAt": "2027-01-09",
+    "publishedAt": "2027-02-25",
+    "updatedAt": "2027-02-25",
     "author": "배터리콜",
     "postCategories": [
       "blog"
@@ -4694,8 +4694,8 @@ export const scheduledGuides: Guide[] = [
     "title": "폐배터리 처리와 반납: 헌 자동차 배터리는 어디로 보내야 할까",
     "excerpt": "교체하고 나온 헌 자동차 배터리는 일반 쓰레기가 아닙니다. 자동차 폐납축전지를 내놓는 곳, 보관할 때 주의할 점, 전기차 배터리 반납 제도의 변화를 정리했습니다.",
     "status": "published",
-    "publishedAt": "2027-01-10",
-    "updatedAt": "2027-01-10",
+    "publishedAt": "2027-03-03",
+    "updatedAt": "2027-03-03",
     "author": "배터리콜",
     "postCategories": [
       "blog"
